@@ -27,3 +27,7 @@ For a cheetsheet download this file: https://guides.github.com/pdfs/markdown-che
 - All of the folder names need to be lowercase
 - Use always the full path to the images like below: 
 ```![PowerPanel example](/supportpages/images/photo.png)``` (Github does not show the image, this is fine.)
+
+
+### Support page template
+To help you creating your first page, please use our template: https://github.com/PowerPanel/supportpages/blob/master/template/template.md This page contains tips and the page has the correct layout already.
